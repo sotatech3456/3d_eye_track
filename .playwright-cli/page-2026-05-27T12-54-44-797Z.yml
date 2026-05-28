@@ -1,0 +1,24 @@
+- main [ref=e2]:
+  - generic "Gaze Window 3D scene" [ref=e3]
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - paragraph [ref=e6]: Depth Screen Prototype
+      - heading "Gaze Window" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Pointer input ready
+    - generic "input readout" [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: Pointer
+        - generic [ref=e12]: Input
+      - generic [ref=e13]:
+        - generic [ref=e14]: "0.00"
+        - generic [ref=e15]: Depth
+      - generic [ref=e16]:
+        - generic [ref=e17]: 0/3
+        - generic [ref=e18]: Locks
+      - generic [ref=e19]:
+        - generic [ref=e20]: Pointer
+        - generic [ref=e21]: Direction
+    - generic [ref=e22]:
+      - button "Camera" [ref=e23]
+      - button "Calibrate" [ref=e24]
+  - status

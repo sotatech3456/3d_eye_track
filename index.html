@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reachable Gaze Space</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main id="app">
+    <canvas id="world"></canvas>
+
+    <div id="hud" aria-live="polite">
+      <div class="metric">
+        <span>視線</span>
+        <strong id="direction">未開始</strong>
+      </div>
+      <div class="metric">
+        <span>距離</span>
+        <strong id="depth">--</strong>
+      </div>
+      <div class="metric">
+        <span>リーチ</span>
+        <strong id="reachStatus">待機</strong>
+      </div>
+      <div class="metric metric-wide">
+        <span>補正</span>
+        <strong id="correction">--</strong>
+      </div>
+    </div>
+
+    <div id="controls">
+      <button id="calibrateButton" type="button" disabled>補正する</button>
+      <button id="startButton" type="button">Loading 3D...</button>
+    </div>
+
+    <div id="reticle" aria-hidden="true"></div>
+
+    <div id="cameraPreview" aria-hidden="true">
+      <video id="webcam" autoplay playsinline muted></video>
+      <canvas id="debugCanvas"></canvas>
+    </div>
+  </main>
+
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

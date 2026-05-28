@@ -1,0 +1,12 @@
+- main [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: 視線
+      - strong [ref=e7]: 未開始
+    - generic [ref=e8]:
+      - generic [ref=e9]: 距離
+      - strong [ref=e10]: "--"
+    - generic [ref=e11]:
+      - generic [ref=e12]: リーチ
+      - strong [ref=e13]: 待機
+  - button "Start Camera" [ref=e14] [cursor=pointer]
